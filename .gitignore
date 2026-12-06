@@ -1,0 +1,9 @@
+﻿venv/
+.venv/
+__pycache__/
+*.py[cod]
+.idea/
+.vscode/
+*.log
+models/pipeline_model_v3.joblib
+models/pipeline_model_compressed.joblib

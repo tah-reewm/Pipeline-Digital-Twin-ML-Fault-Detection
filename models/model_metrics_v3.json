@@ -1,0 +1,104 @@
+{
+    "dataset": "dataset/pipeline_fault_dataset_v3.csv",
+    "algorithm": "Random Forest",
+    "features": [
+        "P_all",
+        "Q_all"
+    ],
+    "class_names": {
+        "0": "Normal",
+        "1": "Leakage",
+        "2": "Blockage",
+        "3": "Pressure Surge"
+    },
+    "random_state": 42,
+    "training_records": 60611,
+    "testing_records": 15153,
+    "accuracy": 0.6103741833300337,
+    "balanced_accuracy": 0.687913767366515,
+    "macro_precision": 0.6863627510532073,
+    "macro_recall": 0.687913767366515,
+    "macro_f1": 0.6821792671547504,
+    "weighted_f1": 0.6141300147074562,
+    "classification_report": {
+        "Normal": {
+            "precision": 0.8811320754716981,
+            "recall": 0.9550102249488752,
+            "f1-score": 0.9165848871442591,
+            "support": 489.0
+        },
+        "Leakage": {
+            "precision": 0.6929450757575758,
+            "recall": 0.5988134206219312,
+            "f1-score": 0.642449517120281,
+            "support": 4888.0
+        },
+        "Blockage": {
+            "precision": 0.6881481481481482,
+            "recall": 0.5701718494271686,
+            "f1-score": 0.6236294473036473,
+            "support": 4888.0
+        },
+        "Pressure Surge": {
+            "precision": 0.48322570483540717,
+            "recall": 0.6276595744680851,
+            "f1-score": 0.5460532170508142,
+            "support": 4888.0
+        },
+        "accuracy": 0.6103741833300337,
+        "macro avg": {
+            "precision": 0.6863627510532073,
+            "recall": 0.687913767366515,
+            "f1-score": 0.6821792671547504,
+            "support": 15153.0
+        },
+        "weighted avg": {
+            "precision": 0.6298201351938435,
+            "recall": 0.6103741833300337,
+            "f1-score": 0.6141300147074562,
+            "support": 15153.0
+        }
+    },
+    "confusion_matrix": [
+        [
+            467,
+            2,
+            11,
+            9
+        ],
+        [
+            9,
+            2927,
+            400,
+            1552
+        ],
+        [
+            20,
+            361,
+            2787,
+            1720
+        ],
+        [
+            34,
+            934,
+            852,
+            3068
+        ]
+    ],
+    "held_out_scenarios": {
+        "Leakage": [
+            "LEAKAGE_06",
+            "LEAKAGE_07"
+        ],
+        "Blockage": [
+            "BLOCKAGE_05",
+            "BLOCKAGE_09"
+        ],
+        "Pressure Surge": [
+            "PRESSURE_SURGE_01",
+            "PRESSURE_SURGE_10"
+        ]
+    },
+    "split_method": "Scenario-aware synthetic split; chronological normal split",
+    "limitations": "Evaluation uses simplified synthetic fault scenarios and one original Normal Simulink sequence. It does not establish real-world field performance."
+}
